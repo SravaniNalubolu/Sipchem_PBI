@@ -1,0 +1,35 @@
+Type,CATEGORY,Description type,New SLA (Days),Description Name
+NB,Non-Urgent,PO Release Non- Urgent,24,Standard PO
+ZEM1,Urgent,PO Release Emergency,5,PM Emergency -1
+ZEM2,Urgent,PO Release Emergency,5,PM Emergency -2
+ZEM3,Urgent,PO Release Emergency,5,PM Emergency -3
+ZFRL,Non-Urgent,PO Release Non- Urgent,24,Blanket Rel(Contr)PO
+ZPI,Non-Urgent,PO Release Non- Urgent,24,Purch PO. Pipeline
+ZRL,Non-Urgent,PO Release Non- Urgent,24,Release Order
+ZSB,Non-Urgent,PO Release Non- Urgent,24,Street Buying
+ZSH,Non-Urgent,PO Release Non- Urgent,24,Shutdown PO
+ZTA,Non-Urgent,PO Release Non- Urgent,24,Turnaround PO
+ZTS,Non-Urgent,PO Release Non- Urgent,24,Timesheet - Rel Ord.
+ZTSM,Non-Urgent,PO Release Non- Urgent,24,Timesheet - Man. PO
+ZUR,Urgent,PO Release Urgent,12,Urgent PO
+ZURL,Urgent,PO Release Urgent,12,Urgent Rel PO
+ZUTP,Urgent,PO Release Urgent,12,Urgent Turnaround PO
+ZTM1,Non-Urgent,PO Release Non- Urgent,24,KSA TM Service PO
+ZTRD,Non-Urgent,PO Release Non- Urgent,24,PO-Training Department
+ZPP,Non-Urgent,PO Release Non- Urgent,24,Payment Process PO
+FO,Non-Urgent,PO Release Non- Urgent,24,Blanket order
+ZPRJ,Non-Urgent,PO Release Non- Urgent,24,Project PO
+ZCON,Non-Urgent,PO Release Non- Urgent,24,Vend Stocking Program
+ZCP,Non-Urgent,PO Release Non- Urgent,24,Capital PO
+ZCT,Non-Urgent,PO Release Non- Urgent,24,Ariba Catalog
+ZMP4,Non-Urgent,PO Release Non- Urgent,24,MP - Standard PO
+ZMP5,Non-Urgent,PO Release Non- Urgent,24,MP - Release Order
+ZMP6,Non-Urgent,PO Release Non- Urgent,24,MP - Invoice Rel Ord
+ZRET,Non-Urgent,PO Release Non- Urgent,24,PO Returns
+ZTM2,Non-Urgent,PO Release Non- Urgent,24,EU TM Service PO
+ZUB,Non-Urgent,PO Release Non- Urgent,24,STO Plant-Plant
+ZIC,Non-Urgent,PO Release Non- Urgent,24,STO - Intercompany
+ZATR,Non-Urgent,PO Release Non- Urgent,24,SMC BTB MARK PO
+ZAST,Non-Urgent,PO Release Non- Urgent,24, 
+ZTRP,Non-Urgent,PO Release Non- Urgent,24, 
+ZSS,Non-Urgent,PO Release Non- Urgent,24, 
